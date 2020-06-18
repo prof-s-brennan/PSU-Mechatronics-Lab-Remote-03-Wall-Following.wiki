@@ -1,6 +1,7 @@
 Welcome to the PSU-Mechatronics-Lab-Remote-03-Wall-Following Wiki
-
 This is the code repository for the Mechatronics Wall following Robot
+![RobotWallFollowing](https://github.com/prof-s-brennan/PSU-Mechatronics-Lab-Remote-03-Wall-Following/blob/master/RobotWallFollowing.png)
+
 
 # Overview
 This code runs a simulation of a wall following robot using MATLAB code. It is separated into several subroutines, explained below.
