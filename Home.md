@@ -13,4 +13,4 @@ IR_distance = fcn_emulateIRSensorDistance(distance)
 A test script, script_test_fcn_emulateIRSensorDistance.m, is included.
 
 The result is an IR sensor reading that is noisy, like the original sensor.
-![IRSensorEmulation]()
+![IRSensorEmulation](fcn_emulateIRSensorDistance.png)
